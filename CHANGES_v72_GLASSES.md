@@ -1,0 +1,5 @@
+# v72 - GLASSES in the STORE (FASHION > glasses icon)
+- New item **BLACK WAYFARER SHADES** (cat "glasses", 299 coins) in assets/store/store.json (+ store/sunglasses_black_wayfarer.jpg, manifest synced). The 14 old items and the old blob are byte-for-byte unchanged (new data only appended).
+- Fitted to the survivor's own face AFTER the game's FaceTune reshape (tools/glasses_v72/head_lib.py ports FaceTune.warp): lenses on the eyes, frame wraps in front of brows / cheeks (no vertex closer than 3 mm to the face), arms ride over the temple and the top of the ear (measured per side: the hair is not symmetric), pads touch the nose.
+- Skinned 100 % to bone 11 (the head bone), so the glasses turn and nod with headYaw / headPitch (not bone 0, which would stay behind when the head turns).
+- Kotlin: Wear.glasses, Cloth.draw(glassesId=), CharacterModel.draw(glasses=), Account (login / sync), StoreView live 3D preview + BUY / WEAR / REMOVE like shoes, LobbyAvatarView preview, MainActivity wiring. Bots draw without glasses.
